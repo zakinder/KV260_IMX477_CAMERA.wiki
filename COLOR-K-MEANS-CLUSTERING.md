@@ -18,5 +18,9 @@ Generated image below is the result of k-mean clustering using 6 colors referenc
 
 ***
 
-<img src="https://github.com/zakinder/KRIA_KV260_IMX477_CAMERA/blob/main/KV260/doc/references/Picture1.jpg" width="500">
-<img src="https://github.com/zakinder/KRIA_KV260_IMX477_CAMERA/blob/main/KV260/doc/references/Picture2.jpg" width="500">
+<img src="https://github.com/zakinder/KRIA_KV260_IMX477_CAMERA/blob/main/KV260/doc/references/Picture1.jpg" width="300">
+<img src="https://github.com/zakinder/KRIA_KV260_IMX477_CAMERA/blob/main/KV260/doc/references/Picture2.jpg" width="300">
+
+***
+<img src="https://github.com/zakinder/KRIA_KV260_IMX477_CAMERA/blob/main/KV260/doc/references/Picture3.jpg" width="300">
+<img src="https://github.com/zakinder/KRIA_KV260_IMX477_CAMERA/blob/main/KV260/doc/references/Picture4.jpg" width="300">
